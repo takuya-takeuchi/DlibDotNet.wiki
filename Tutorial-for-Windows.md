@@ -28,11 +28,8 @@
 ```
 mkdir build
 cd build
-cmake -G "Visual Studio 15 2017 Win64" -DDLIB_JPEG_SUPPORT=ON -DDLIB_PNG_SUPPORT=ON -DDLIB_GIF_SUPPORT=ON ..
+cmake -G "Visual Studio 15 2017 Win64" ..
 ```
-3. Open **build\DlibDotNet.Native.vcxproj** by text editor
-3. Replace **_WINDOWS** to **_WINDOWS;DLIB_JPEG_SUPPORT;DLIB_PNG_SUPPORT;DLIB_GIF_SUPPORT**
-   * It it NOT necessary if you need to manipulate jpeg, png and gif images.
 3. Type the following code in a console:
 ```
 cmake --build . --config Release
