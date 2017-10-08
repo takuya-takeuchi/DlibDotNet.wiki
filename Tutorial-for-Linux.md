@@ -21,3 +21,8 @@ So you should NOT refer the following contents.
      * You must NOT include dlib directory. You should use **/usr/local/bin/DLib/19.7**  rather than **D:/Works/Lib/DLib/19.7/dlib**
    * GIFLIB_PATH
      * Ex. /usr/local/bin/giflib/5.1.4
+1. Install libX11-devel for some environmental
+   * The following command for RHEL and Fedora
+```
+sudo yum install libX11-devel /y
+```
