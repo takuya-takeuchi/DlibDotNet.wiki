@@ -8,6 +8,10 @@
 * Visual Studio
   * Recommended 2017
 
+# How to build dlib
+DlibDotNet.Native requires dlib.lib.
+You can refer [official page](http://dlib.net/compile.html)
+
 # How to build DlibDotNet.Native
 ## Preparations
 1. Clone Dlib.Net repository to any directory
