@@ -50,6 +50,7 @@ cmake --build . --config Debug
 
 # How to build DlibDotNet
 ## Preparations
+1. Install .NET Core 2.0 by following the [official page](https://www.microsoft.com/net/core)
 ## Build
 1. Open **DlibDotNet/src/DlibDotNet.Native** in console
 1. Type the following code in a console:
