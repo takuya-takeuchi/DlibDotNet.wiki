@@ -1,6 +1,3 @@
-# This page is under construction.
-So you should NOT refer the following contents.
-
 # Requirements
 * [dlib](http://dlib.net/)
   * dlib includes [libjpeg](http://www.ijg.org/), [libpng](http://libpng.org/pub/png/libpng.html) and [zlib](https://zlib.net/)
