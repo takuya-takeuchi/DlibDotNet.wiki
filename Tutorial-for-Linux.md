@@ -8,7 +8,7 @@ So you should NOT refer the following contents.
 * [CMake](https://cmake.org/)
   * 3.0 or higher
   * If you do not want to add CMake path to environment variable, you must type fullpath of CMake when build library.
-
+* [.NET Core 2.0](https://www.microsoft.com/net/core)
 # How to build dlib
 DlibDotNet.Native requires dlib.lib.
 You can refer [official page](http://dlib.net/compile.html)
@@ -47,3 +47,9 @@ Or
 cmake --build . --config Debug
 ```
 4. libDlibDotNet.Native.so will be in **build**
+
+# How to build DlibDotNet
+## Preparations
+## Build
+1. Open **DlibDotNet/src/DlibDotNet.Native** in console
+1. Type the following code in a console:
