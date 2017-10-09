@@ -44,6 +44,8 @@ cmake --build . --config Debug
 6. Binary files will be in **build\Release** or **build\Debug**
 
 # How to build DlibDotNet by Visual Studio
+## Preparations
+1. Refer Prerequisites for .NET Core on Windows](https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore2x)
 ## Build
 1. Open **DlibDotNet\DlibDotNet.sln** in Visual Studio
 1. Do build command for DlibDotNet project
