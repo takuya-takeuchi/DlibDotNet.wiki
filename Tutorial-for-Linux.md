@@ -31,7 +31,7 @@ You can refer [official page](http://dlib.net/compile.html)
 sudo yum install libX11-devel /y
 ```
 ## Build
-1. Open **DlibDotNet\src\DlibDotNet.Native** in terminal
+1. Open **DlibDotNet\src\DlibDotNet.Native** in console
 1. Type the following code in a console:
 ```
 mkdir build
@@ -46,4 +46,4 @@ Or
 ```
 cmake --build . --config Debug
 ```
-6. libDlibDotNet.Native.so will be in **build**
+4. libDlibDotNet.Native.so will be in **build**
