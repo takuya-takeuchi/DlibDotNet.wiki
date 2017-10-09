@@ -53,3 +53,10 @@ cmake --build . --config Debug
 ## Build
 1. Open **DlibDotNet/src/DlibDotNet.Native** in console
 1. Type the following code in a console:
+```
+dotnet build -c Release
+```
+Or
+```
+dotnet build -c Debug
+```
