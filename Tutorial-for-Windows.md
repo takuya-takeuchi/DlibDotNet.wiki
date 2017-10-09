@@ -9,8 +9,7 @@
   * Recommended 2017
 
 # How to build dlib
-DlibDotNet.Native requires dlib.lib.
-You can refer [official page](http://dlib.net/compile.html)
+DlibDotNet.Native requires dlib.lib. You can refer [official page](http://dlib.net/compile.html)
 
 # How to build DlibDotNet.Native
 ## Preparations
