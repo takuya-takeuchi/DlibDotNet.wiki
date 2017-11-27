@@ -1,5 +1,6 @@
 # Requirements
 * [dlib](http://dlib.net/)
+  * 19.7 or higher
   * dlib includes [libjpeg](http://www.ijg.org/), [libpng](http://libpng.org/pub/png/libpng.html) and [zlib](https://zlib.net/)
 * [giflib](http://giflib.sourceforge.net/)
 * [CMake](https://cmake.org/)
