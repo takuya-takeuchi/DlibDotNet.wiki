@@ -1,6 +1,6 @@
 # Requirements
 * [dlib](http://dlib.net/)
-  * 19.7 or higher
+  * 19.8 or higher
     * Old version can NOT use!!
   * dlib includes [libjpeg](http://www.ijg.org/), [libpng](http://libpng.org/pub/png/libpng.html) and [zlib](https://zlib.net/)
 * [giflib](http://giflib.sourceforge.net/)
@@ -22,19 +22,18 @@ DlibDotNet.Native requires dlib.lib. You can refer [official page](http://dlib.n
 1. Extract dlib and giflib files to any directory
 1. Modify giflib files
    * Replace **#include <unistd.h>** to **#include <io.h>** in all files
-1. Add the following environment variable to system
-   * DLIB_PATH
-     * Ex. D:/Works/Lib/DLib/19.7
-     * You must NOT include dlib directory. You should use **D:/Works/Lib/DLib/19.7**  rather than **D:/Works/Lib/DLib/19.7/dlib**
-   * GIFLIB_PATH
-     * Ex. D:/Works/Lib/giflib/5.1.4
+
 ## Build
 1. Open **DlibDotNet\src\DlibDotNet.Native** in command prompt
 1. Type the following code in a console:
 ```
 mkdir build
 cd build
-cmake -G "Visual Studio 15 2017 Win64" ..
+cmake -G "Visual Studio 15 2017 Win64" ^
+      -DDLIB_PATH=D:/Works/Lib/DLib/19.8 ^
+      -DDLIB_LIBPATH=D:/Works/Lib/DLib/19.8/build/MSVC14.1/64 ^
+      -DGIFLIB_PATH=D:/Works/Lib/giflib/5.1.4 ^
+      ..
 ```
 3. Type the following code in a console:
 ```
