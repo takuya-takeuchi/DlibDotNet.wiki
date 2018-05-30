@@ -3,7 +3,6 @@
   * 19.8 or higher
     * Old version can NOT use!!
   * dlib includes [libjpeg](http://www.ijg.org/), [libpng](http://libpng.org/pub/png/libpng.html) and [zlib](https://zlib.net/)
-* [giflib](http://giflib.sourceforge.net/)
 * [CMake](https://cmake.org/)
   * 3.0 or higher
   * If you do not want to add CMake path to environment variable, you must type fullpath of CMake when build library.
@@ -11,17 +10,11 @@
   * Recommended 2017
 * [.NET Core 2.0](https://www.microsoft.com/net/core)
 
-# How to build dlib
-DlibDotNet.Native requires dlib.lib. You can refer [official page](http://dlib.net/compile.html)
-
 # How to build DlibDotNet.Native
 ## Preparations
 1. Clone Dlib.Net repository to any directory
 1. Download dlib package from [officail site](http://dlib.net/)
-1. Download giflib package from [dowload page](https://sourceforge.net/projects/giflib/)
-1. Extract dlib and giflib files to any directory
-1. Modify giflib files
-   * Replace **#include <unistd.h>** to **#include <io.h>** in all files
+1. Extract dlib file to any directory
 
 ## Build
 1. Open **DlibDotNet\src\DlibDotNet.Native** in command prompt
@@ -31,8 +24,6 @@ mkdir build
 cd build
 cmake -G "Visual Studio 15 2017 Win64" ^
       -DDLIB_PATH=D:/Works/Lib/DLib/19.8 ^
-      -DDLIB_LIBPATH=D:/Works/Lib/DLib/19.8/build/MSVC14.1/64 ^
-      -DGIFLIB_PATH=D:/Works/Lib/giflib/5.1.4 ^
       ..
 ```
 3. Type the following code in a console:
