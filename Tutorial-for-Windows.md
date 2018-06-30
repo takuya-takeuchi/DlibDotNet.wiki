@@ -36,6 +36,32 @@ cmake --build . --config Debug
 ```
 6. Binary files will be in **build\Release** or **build\Debug**
 
+# How to build DlibDotNet.Native.Dnn
+## Preparations
+1. Clone Dlib.Net repository to any directory
+1. Download dlib package from [officail site](http://dlib.net/)
+1. Extract dlib file to any directory
+
+## Build
+1. Open **DlibDotNet\src\DlibDotNet.Native.Dnn** in command prompt
+1. Type the following code in a console:
+```
+mkdir build
+cd build
+cmake -G "Visual Studio 15 2017 Win64" ^
+      -DDLIB_PATH=D:/Works/Lib/DLib/19.8 ^
+      ..
+```
+3. Type the following code in a console:
+```
+cmake --build . --config Release
+```
+Or
+```
+cmake --build . --config Debug
+```
+6. Binary files will be in **build\Release** or **build\Debug**
+
 # How to build DlibDotNet by Visual Studio
 ## Preparations
 1. Refer Prerequisites for .NET Core on Windows](https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore2x)
@@ -47,7 +73,7 @@ cmake --build . --config Debug
 ## Preparations
 1. Install .NET Core 2.0 by following the [official page](https://www.microsoft.com/net/core)
 ## Build
-1. Open **DlibDotNet\src\DlibDotNet.Native** in console
+1. Open **DlibDotNet\src\DlibDotNet** in console
 1. Type the following code in a console:
 ```
 dotnet build -c Release
