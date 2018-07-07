@@ -10,7 +10,7 @@
 ```
 mkdir build
 cd build
-cmake -G "Visual Studio 15 2017 Win64" ^
+cmake -G "Visual Studio 15 2017 Win64" -T host=x64 ^
       -D DLIB_PATH=D:/Works/Lib/DLib/19.8 ^
       -D CMAKE_PREFIX_PATH=D:/Works/Lib/NVIDIA/cuDNN/9.1/7.0/Win10 ^
       ..
