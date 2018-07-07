@@ -48,7 +48,7 @@ cmake --build . --config Debug
 ```
 mkdir build
 cd build
-cmake -G "Visual Studio 15 2017 Win64" ^
+cmake -G "Visual Studio 15 2017 Win64" -T host=x64 ^
       -DDLIB_PATH=D:/Works/Lib/DLib/19.8 ^
       ..
 ```
