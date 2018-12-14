@@ -4,7 +4,7 @@
 1. Download dlib package from [officail site](http://dlib.net/)
 1. Extract dlib file to any directory
 
-## Build
+## Build for Windows
 1. Open **DlibDotNet\src\DlibDotNet.Native** or **DlibDotNet\src\DlibDotNet.Native.Dnn** in command prompt
 1. Type the following code in a console:
 ```
@@ -12,7 +12,20 @@ mkdir build
 cd build
 cmake -G "Visual Studio 15 2017 Win64" -T host=x64 ^
       -D DLIB_PATH=D:/Works/Lib/DLib/19.8 ^
+      -D DLIB_USE_CUDA=ON ^
       -D CMAKE_PREFIX_PATH=D:/Works/Lib/NVIDIA/cuDNN/9.1/7.0/Win10 ^
+      ..
+```
+
+## Build for Linux
+1. Open **DlibDotNet\src\DlibDotNet.Native** or **DlibDotNet\src\DlibDotNet.Native.Dnn** in command prompt
+1. Type the following code in a console:
+```
+mkdir build
+cd build
+cmake -D DLIB_PATH=/media/hdd/work/Lib/DLib/19.15 \
+      -D DLIB_USE_CUDA=ON \
+      -D CUDA_cublas_device_LIBRARY=/usr/local/cuda-10.0/lib64/libcublas_static.a
       ..
 ```
 
