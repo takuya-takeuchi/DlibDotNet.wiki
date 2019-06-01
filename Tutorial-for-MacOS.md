@@ -6,8 +6,6 @@
   * 3.0 or higher
   * If you do not want to add CMake path to environment variable, you must type fullpath of CMake when build library.
 * [.NET Core 2.0](https://www.microsoft.com/net/core)
-# How to build dlib
-DlibDotNet.Native requires libdlib.a. You can refer [official page](http://dlib.net/compile.html)
 
 # Preparations
 
