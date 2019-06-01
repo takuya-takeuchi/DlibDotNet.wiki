@@ -39,10 +39,6 @@ cmake --build . --config Debug
 6. Binary files will be in **build\Release** or **build\Debug**
 
 # How to build DlibDotNet.Native.Dnn
-## Preparations
-1. Clone Dlib.Net repository to any directory
-1. Download dlib package from [officail site](http://dlib.net/)
-1. Extract dlib file to any directory
 
 ## Build
 1. Open **DlibDotNet\src\DlibDotNet.Native.Dnn** in command prompt
