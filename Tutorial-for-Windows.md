@@ -9,14 +9,15 @@
   * Recommended 2017
 * [.NET Core 2.0](https://www.microsoft.com/net/core)
 
-# How to build DlibDotNet.Native
-## Preparations
+# Preparations
 
 ````
 git clone https://github.com/takuya-takeuchi/DlibDotNet
 cd DlibDotNet
 Initialize.bat
 ````
+
+# How to build DlibDotNet.Native
 
 ## Build
 1. Open **DlibDotNet\src\DlibDotNet.Native** in command prompt
