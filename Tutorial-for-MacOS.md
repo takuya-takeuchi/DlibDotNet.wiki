@@ -17,6 +17,10 @@ cd DlibDotNet
 ## Install X11
 * Please refer [About X11 for Mac](https://support.apple.com/en-us/HT201341)
 
+#### :bulb: NOTE
+
+You need to launch XQuarts when use GUI functions of DlibDotNet
+
 # How to build DlibDotNet.Native
 
 ## Build
