@@ -7,7 +7,7 @@ using (var mat = CvInvoke.Imread("Lenna.png", ImreadModes.AnyColor))
     mat.CopyTo(array);
 
     // TODO: support BGR image
-    using (var image = new Matrix<RgbPixel>(array, mat.Height, mat.Width, mat.ElementSize))
+    using (var image = new DlibDotNet.Matrix<RgbPixel>(array, mat.Height, mat.Width, mat.ElementSize))
     {
         // something to do
     }
