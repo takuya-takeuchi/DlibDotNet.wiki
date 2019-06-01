@@ -14,7 +14,7 @@ using (var mat = Cv2.ImRead("Lenna.png", ImreadModes.AnyColor))
 }
 ```
 
-https://github.com/takuya-takeuchi/DlibDotNet/tree/master/examples/3rdparty/OpenCVSharp/MatToMatrix
+https://github.com/takuya-takeuchi/DlibDotNet/tree/master/examples/3rdparty/EmguCV/MatToMatrix
 
 ## To DlibDotNet.Array2D&lt;T&gt;
 
@@ -31,4 +31,4 @@ using (var mat = Cv2.ImRead("Lenna.png", ImreadModes.AnyColor))
 }
 ````
 
-https://github.com/takuya-takeuchi/DlibDotNet/tree/master/examples/3rdparty/OpenCVSharp/MatToArray2D
+https://github.com/takuya-takeuchi/DlibDotNet/tree/master/examples/3rdparty/EmguCV/MatToArray2D
