@@ -1,7 +1,6 @@
 # Requirements
 * [dlib](http://dlib.net/)
-  * 19.8 or higher
-    * Old version can NOT use!!
+  * You need not to download dlib
   * dlib includes [libjpeg](http://www.ijg.org/), [libpng](http://libpng.org/pub/png/libpng.html) and [zlib](https://zlib.net/)
 * [CMake](https://cmake.org/)
   * 3.0 or higher
@@ -12,9 +11,12 @@
 
 # How to build DlibDotNet.Native
 ## Preparations
-1. Clone Dlib.Net repository to any directory
-1. Download dlib package from [officail site](http://dlib.net/)
-1. Extract dlib file to any directory
+
+````
+git clone https://github.com/takuya-takeuchi/DlibDotNet
+cd DlibDotNet
+Initialize.bat
+````
 
 ## Build
 1. Open **DlibDotNet\src\DlibDotNet.Native** in command prompt
@@ -22,8 +24,7 @@
 ```
 mkdir build
 cd build
-cmake -G "Visual Studio 15 2017 Win64" ^
-      -DDLIB_PATH=D:/Works/Lib/DLib/19.8 ^
+cmake -G "Visual Studio 15 2017 Win64" -T host=x64 ^
       ..
 ```
 3. Type the following code in a console:
@@ -49,7 +50,6 @@ cmake --build . --config Debug
 mkdir build
 cd build
 cmake -G "Visual Studio 15 2017 Win64" -T host=x64 ^
-      -DDLIB_PATH=D:/Works/Lib/DLib/19.8 ^
       ..
 ```
 3. Type the following code in a console:
