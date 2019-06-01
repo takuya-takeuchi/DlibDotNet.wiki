@@ -1,6 +1,6 @@
 ## To DlibDotNet.Matrix&lt;T&gt;
 
-```
+```c#
 using (var mat = Cv2.ImRead("Lenna.png", ImreadModes.AnyColor))
 {
     var array = new byte[mat.Width * mat.Height * mat.ElemSize()];
@@ -18,7 +18,7 @@ https://github.com/takuya-takeuchi/DlibDotNet/tree/master/examples/3rdparty/Open
 
 ## To DlibDotNet.Array2D&lt;T&gt;
 
-````
+````c#
 using (var mat = Cv2.ImRead("Lenna.png", ImreadModes.AnyColor))
 {
     var array = new byte[mat.Width * mat.Height * mat.ElemSize()];
