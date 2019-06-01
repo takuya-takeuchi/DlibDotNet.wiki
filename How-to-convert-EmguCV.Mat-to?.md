@@ -1,7 +1,7 @@
 ## To DlibDotNet.Matrix&lt;T&gt;
 
 ```c#
-using (var mat = Cv2.ImRead("Lenna.png", ImreadModes.AnyColor))
+using (var mat = CvInvoke.Imread("Lenna.png", ImreadModes.AnyColor))
 {
     var array = new byte[mat.Width * mat.Height * mat.ElementSize];
     mat.CopyTo(array);
@@ -19,7 +19,7 @@ https://github.com/takuya-takeuchi/DlibDotNet/tree/master/examples/3rdparty/Emgu
 ## To DlibDotNet.Array2D&lt;T&gt;
 
 ````c#
-using (var mat = Cv2.ImRead("Lenna.png", ImreadModes.AnyColor))
+using (var mat = CvInvoke.Imread("Lenna.png", ImreadModes.AnyColor))
 {
     var array = new byte[mat.Width * mat.Height * mat.ElementSize];
     mat.CopyTo(array);
