@@ -24,6 +24,7 @@ ToDo
 ### OSX
 
 * X11
+  * Install from [here](https://support.apple.com/en-us/HT201341) or use homebrew
 
 # Install
 
