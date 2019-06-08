@@ -1,7 +1,7 @@
 Welcome to the DlibDotNet wiki!
 
 ### Tutorials
-* [[How to install via NuGet]]
+* [[How to install]]
 * [[Tutorial for Windows]]
 * [[Tutorial for Linux]]
 * [[Tutorial for MacOS]]
