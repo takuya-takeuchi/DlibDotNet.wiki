@@ -27,13 +27,13 @@ ToDo
 
 # Install
 
-## Visual Studio
+### Visual Studio
 
 ````
 PM> Install-Package DlibDotNet
 ````
 
-## .NET CLI
+### .NET CLI
 
 ````
 > dotnet add package DlibDotNet
