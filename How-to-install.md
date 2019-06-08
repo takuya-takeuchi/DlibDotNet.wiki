@@ -20,11 +20,15 @@ You can install the following nuget packages.
 ### Linux
 
 * X11
+  * Ubuntu: `sudo apt-get install libx11-6`
+* OpenBLAS
+  * Ubuntu: `sudo apt-get install libopenblas-dev`
 
 ### OSX
 
 * X11
-  * Install from [here](https://support.apple.com/en-us/HT201341) or use homebrew
+  * Install from [here](https://support.apple.com/en-us/HT201341)
+  * `brew cask install xquartz`
 
 # Install
 
