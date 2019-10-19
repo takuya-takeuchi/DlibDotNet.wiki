@@ -19,11 +19,12 @@ cd DlibDotNet
 
 ## RHEL and Fedora
 ```
-sudo yum install libX11-devel /y
+sudo yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+sudo yum install libX11-devel openblas-devel
 ```
 ## Ubuntu and debian
 ```
-sudo apt-get install libx11-dev
+sudo apt-get install libx11-dev libopenblas-dev
 ```
 
 # How to build DlibDotNet.Native
