@@ -8,6 +8,8 @@ You can install the following nuget packages.
   * For computer installed CUDA 9.2.
 * **DlibDotNet.CUDA100**
   * For computer installed CUDA 10.0.
+* **DlibDotNet.MKL**
+  * For intel CPU and use Intel Math Kernel Library
 * **DlibDotNet-ARM**
   * For only ARM CPU. It is alpha release and experimental.
 
