@@ -13,4 +13,3 @@ Welcome to the DlibDotNet wiki!
 * [[DlibDotNet is not copied to output directory]]
 * [[Unable to load DLL 'DlibDotNetNativeXXX': The specified module could not be found. (Exception from HRESULT: 0x8007007E)]]
 * [[Unable to load DLL 'DlibDotNetNativeXXX': A dynamic link library (DLL) initialization routine failed. (Exception from HRESULT: 0x8007045A)]]
-* [[An attempt was made to load a program with an incorrect format. (Exception from HRESULT: 0x8007000B)]]
