@@ -11,3 +11,4 @@ Welcome to the DlibDotNet wiki!
 * [[How to convert OpenCVSharp.Mat to?]]
 * [[How to convert EmguCV.Mat to?]]
 * [[DlibDotNet is not copied to output directory]]
+* [[0x8007007E]]
