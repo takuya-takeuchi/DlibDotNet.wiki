@@ -11,4 +11,4 @@ Welcome to the DlibDotNet wiki!
 * [[How to convert OpenCVSharp.Mat to?]]
 * [[How to convert EmguCV.Mat to?]]
 * [[DlibDotNet is not copied to output directory]]
-* [[0x8007007E]]
+* [[Unable to load DLL 'DlibDotNetNativeXXX': The specified module could not be found. (Exception from HRESULT: 0x8007007E)]]
