@@ -44,7 +44,7 @@ cmake --build . --config Debug
 # How to build DlibDotNet.Native.Dnn
 
 ## Build
-1. Open **DlibDotNet/src/DlibDotNet.Native** in console
+1. Open **DlibDotNet/src/DlibDotNet.Native.Dnn** in console
 1. Type the following code in a console:
 ```
 mkdir build
