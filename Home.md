@@ -11,7 +11,6 @@ Welcome to the DlibDotNet wiki!
 * [[Tutorial for Windows]]
 * [[Tutorial for Linux]]
 * [[Tutorial for MacOS]]
-* [[Tutorial for using CUDA]]
 
 ### FAQ
 * [[How to convert OpenCVSharp.Mat to?]]
