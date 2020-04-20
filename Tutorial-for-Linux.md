@@ -41,7 +41,7 @@ sudo apt-get install libx11-dev libopenblas-dev
 1. Open **DlibDotNet/src/DlibDotNet.Native** in console
 1. Type the following code in a console:
 ```
-$ pwsh Build.ps1 <Release/Debug> <cpu/cuda/mkl> <32/64> <desktop/uwp> <optional: cuda version [92/100/101]
+$ pwsh Build.ps1 <Release/Debug> <cpu/cuda> <32/64> <desktop/uwp> <optional: cuda version [92/100/101]
 ```
 
 * Install [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads) and [cuDNN](https://developer.nvidia.com/rdp/cudnn-download) if you want to use CUDA
@@ -70,15 +70,6 @@ $ pwsh Build.ps1 <Release/Debug> <cpu/cuda/mkl> <32/64> <desktop/uwp> <optional:
 ## Build
 1. Open **DlibDotNet/src/DlibDotNet** in console
 1. Type the following code in a console:
-```
-dotnet build -c Release
-```
-Or
-```
-dotnet build -c Debug
-```
-
-# How to use DlibDotNet?
 
 1. Open **DlibDotNet\src\DlibDotNet** in console
 1. Type the following code in a console:
