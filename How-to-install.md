@@ -37,6 +37,7 @@ You can install the following nuget packages.
 * OpenBLAS
   * Ubuntu: `sudo apt-get install libopenblas-dev`
 * (Optional for CUDA package) [CUDA](https://developer.nvidia.com/cuda-downloads)
+  * We recommend to install latest driver suitable your graphic card and check whether availability CUDA.
 * (Optional for CUDA package) [cuDNN](https://developer.nvidia.com/rdp/cudnn-download)
 * (Optional for MKL pacakge) [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download)
 
