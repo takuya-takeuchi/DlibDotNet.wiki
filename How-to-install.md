@@ -18,6 +18,15 @@ You can install the following nuget packages.
 ### Windows
 
 * Visual C++ 2017 Redistributable Package
+* (Optional for CUDA package) [CUDA](https://developer.nvidia.com/cuda-downloads)
+* (Optional for CUDA package) [cuDNN](https://developer.nvidia.com/rdp/cudnn-download)
+  * Install it to CUDA_HOME directory
+* (Optional for MKL pacakge) [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download)
+  * Deploy the following libraries to application directory from Intel MKL 2019 Initial Release
+    * libiomp5md.dll
+    * mkl_core.dll
+    * mkl_def.dll
+    * mkl_intel_thread.dll
 
 ### Linux
 
@@ -25,12 +34,16 @@ You can install the following nuget packages.
   * Ubuntu: `sudo apt-get install libx11-6`
 * OpenBLAS
   * Ubuntu: `sudo apt-get install libopenblas-dev`
+* (Optional for CUDA package) [CUDA](https://developer.nvidia.com/cuda-downloads)
+* (Optional for CUDA package) [cuDNN](https://developer.nvidia.com/rdp/cudnn-download)
+* (Optional for MKL pacakge) [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download)
 
 ### OSX
 
 * X11
   * Install from [here](https://support.apple.com/en-us/HT201341)
   * `brew cask install xquartz`
+* (Optional for MKL pacakge) [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download)
 
 # Install
 
