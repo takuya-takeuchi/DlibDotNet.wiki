@@ -18,6 +18,8 @@ You can install the following nuget packages.
 ### Windows
 
 * Visual C++ 2017 Redistributable Package
+* (Optional for CUDA package) [NVIDIA Driver](https://www.nvidia.co.jp/Download/index.aspx?lang=en)
+  * We recommend to install latest driver suitable your graphic card and check whether availability CUDA.
 * (Optional for CUDA package) [CUDA](https://developer.nvidia.com/cuda-downloads)
 * (Optional for CUDA package) [cuDNN](https://developer.nvidia.com/rdp/cudnn-download)
   * Install it to CUDA_HOME directory
