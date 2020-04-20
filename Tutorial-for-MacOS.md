@@ -5,7 +5,10 @@
 * [CMake](https://cmake.org/)
   * 3.0 or higher
   * If you do not want to add CMake path to environment variable, you must type fullpath of CMake when build library.
+* [PowerShell Core](https://github.com/PowerShell/PowerShell)
+  * 6.2 or higher
 * [.NET Core 2.0](https://www.microsoft.com/net/core)
+* (Optional for using MKL) [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download)
 
 # Preparations
 
@@ -27,19 +30,12 @@ You need to launch XQuarts when use GUI functions of DlibDotNet
 1. Open **DlibDotNet/src/DlibDotNet.Native** in console
 1. Type the following code in a console:
 ```
-mkdir build
-cd build
-cmake ..
+$ pwsh Build.ps1 <Release/Debug> <cpu/mkl> <32/64> <desktop>
 ```
-3. Type the following code in a console:
-```
-cmake --build . --config Release
-```
-Or
-```
-cmake --build . --config Debug
-```
-4. libDlibDotNetNative.dylib will be in **build**
+
+* Install [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download) if you want to use Intel MKL
+
+3. libDlibDotNetNative.dylib will be in **build_*\Release** or **build_*\Debug**
 
 # How to build DlibDotNet.Native.Dnn
 
@@ -47,19 +43,12 @@ cmake --build . --config Debug
 1. Open **DlibDotNet/src/DlibDotNet.Native.Dnn** in console
 1. Type the following code in a console:
 ```
-mkdir build
-cd build
-cmake ..
+$ pwsh Build.ps1 <Release/Debug> <cpu/mkl> <32/64> <desktop>
 ```
-3. Type the following code in a console:
-```
-cmake --build . --config Release
-```
-Or
-```
-cmake --build . --config Debug
-```
-4. libDlibDotNetNativeDnn.dylib will be in **build**
+
+* Install [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download) if you want to use Intel MKL
+
+3. libDlibDotNetNativeDnn.dylib will be in **build_*\Release** or **build_*\Debug**
 
 # How to build DlibDotNet
 ## Preparations
@@ -68,22 +57,5 @@ cmake --build . --config Debug
 1. Open **DlibDotNet/src/DlibDotNet** in console
 1. Type the following code in a console:
 ```
-dotnet build -c Release
-```
-Or
-```
-dotnet build -c Debug
-```
-
-# How to use DlibDotNet?
-
-For now dotnet command does NOT support specify any executable directory.
-So please refer the following code in a console:
-```
-dotnet restore
-dotnet msbuild /p:Configuration=Release
-mkdir -p bin/Release/netcoreapp2.0
-mv bin/ReleaseMac/netcoreapp2.0/* bin/Release/netcoreapp2.0
-cp ../../src/DlibDotNet.Native/build/libDlibDotNet.Native.dylib bin/Release/netcoreapp2.0/
-dotnet run --configuration Release --no-build
+dotnet build -c <Release/Debug>
 ```
