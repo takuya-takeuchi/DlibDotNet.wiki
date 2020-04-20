@@ -7,7 +7,13 @@
   * If you do not want to add CMake path to environment variable, you must type fullpath of CMake when build library.
 * Visual Studio
   * Recommended 2017
+* [PowerShell Core](https://github.com/PowerShell/PowerShell)
+  * 6.2 or higher
 * [.NET Core 2.0](https://www.microsoft.com/net/core)
+* (Optional for using CUDA) [CUDA](https://developer.nvidia.com/cuda-downloads)
+* (Optional for using CUDA) [cuDNN](https://developer.nvidia.com/rdp/cudnn-download)
+  * Install it to CUDA_HOME directory
+* (Optional for using MKL) [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download)
 
 # Preparations
 
@@ -23,20 +29,13 @@ Initialize.bat
 1. Open **DlibDotNet\src\DlibDotNet.Native** in command prompt
 1. Type the following code in a console:
 ```
-mkdir build
-cd build
-cmake -G "Visual Studio 15 2017 Win64" -T host=x64 ^
-      ..
+$ pwsh Build.ps1 <Release/Debug> <cpu/cuda/mkl> <32/64> <desktop/uwp> <optional: cuda version [92/100/101] or Install directory of Intel MKL>
 ```
-3. Type the following code in a console:
-```
-cmake --build . --config Release
-```
-Or
-```
-cmake --build . --config Debug
-```
-6. Binary files will be in **build\Release** or **build\Debug**
+
+* Install [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads) and [cuDNN](https://developer.nvidia.com/rdp/cudnn-download) if you want to use CUDA
+* Install [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download)
+
+3. Binary files will be in **build_*\Release** or **build_*\Debug**
 
 # How to build DlibDotNet.Native.Dnn
 
@@ -44,20 +43,12 @@ cmake --build . --config Debug
 1. Open **DlibDotNet\src\DlibDotNet.Native.Dnn** in command prompt
 1. Type the following code in a console:
 ```
-mkdir build
-cd build
-cmake -G "Visual Studio 15 2017 Win64" -T host=x64 ^
-      ..
+$ pwsh Build.ps1 <Release/Debug> <cpu/cuda/mkl> <32/64> <desktop/uwp> <optional: cuda version [92/100/101] or Install directory of Intel MKL>
 ```
-3. Type the following code in a console:
-```
-cmake --build . --config Release
-```
-Or
-```
-cmake --build . --config Debug
-```
-6. Binary files will be in **build\Release** or **build\Debug**
+
+* Install [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads) and [cuDNN](https://developer.nvidia.com/rdp/cudnn-download) if you want to use CUDA
+* Install [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download)
+3. Binary files will be in **build_*\Release** or **build_*\Debug**
 
 # How to build DlibDotNet by Visual Studio
 ## Preparations
