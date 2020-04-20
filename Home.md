@@ -2,7 +2,7 @@ Welcome to the DlibDotNet wiki!
 
 ### Tutorials
 
-#### Nuget
+#### From Nuget
 
 * [[How to install]]
 
