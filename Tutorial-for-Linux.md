@@ -46,6 +46,16 @@ $ pwsh Build.ps1 <Release/Debug> <cpu/cuda> <32/64> <desktop/uwp> <optional: cud
 
 * Install [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads) and [cuDNN](https://developer.nvidia.com/rdp/cudnn-download) if you want to use CUDA
 * Install [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download) if you want to use Intel MKL
+  * Use apt-get to install Intel Math Kernel Library
+````
+$ apt-get update
+$ apt install -y wget apt-transport-https
+$ wget https://apt.repos.intel.com/intel-gpg-keys/GPG-PUB-KEY-INTEL-SW-PRODUCTS-2019.PUB
+$ apt-key add GPG-PUB-KEY-INTEL-SW-PRODUCTS-2019.PUB
+$ sh -c 'echo deb https://apt.repos.intel.com/mkl all main > /etc/apt/sources.list.d/intel-mkl.list'
+$ apt-get update
+$ apt-get install -y intel-mkl-64bit-2019.0-045
+````
 
 3. libDlibDotNetNative.so will be in **build_*\Release** or **build_*\Debug**
 
@@ -61,6 +71,16 @@ $ pwsh Build.ps1 <Release/Debug> <cpu/cuda/mkl> <32/64> <desktop/uwp> <optional:
 
 * Install [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads) and [cuDNN](https://developer.nvidia.com/rdp/cudnn-download) if you want to use CUDA
 * Install [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download) if you want to use Intel MKL
+  * Use apt-get to install Intel Math Kernel Library
+````
+$ apt-get update
+$ apt install -y wget apt-transport-https
+$ wget https://apt.repos.intel.com/intel-gpg-keys/GPG-PUB-KEY-INTEL-SW-PRODUCTS-2019.PUB
+$ apt-key add GPG-PUB-KEY-INTEL-SW-PRODUCTS-2019.PUB
+$ sh -c 'echo deb https://apt.repos.intel.com/mkl all main > /etc/apt/sources.list.d/intel-mkl.list'
+$ apt-get update
+$ apt-get install -y intel-mkl-64bit-2019.0-045
+````
 
 3. libDlibDotNetNativeDnn.so will be in **build_*\Release** or **build_*\Debug**
 
