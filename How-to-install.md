@@ -24,7 +24,7 @@ You can install the following nuget packages.
 * (Optional for CUDA package) [cuDNN](https://developer.nvidia.com/rdp/cudnn-download)
   * Install it to CUDA_HOME directory
 * (Optional for MKL pacakge) [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download)
-  * Nuget package bundles the following libraries and it is not necessary to get Intel Math Kernel Library.
+  * Nuget package bundles the following libraries and it is not necessary to install Intel Math Kernel Library.
     * libiomp5md.dll
     * mkl_core.dll
     * mkl_def.dll
