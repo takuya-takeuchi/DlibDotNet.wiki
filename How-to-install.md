@@ -24,7 +24,7 @@ You can install the following nuget packages.
 * (Optional for CUDA package) [cuDNN](https://developer.nvidia.com/rdp/cudnn-download)
   * Install it to CUDA_HOME directory
 * (Optional for MKL pacakge) [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download)
-  * Deploy the following libraries to application directory from Intel MKL 2019 Initial Release
+  * Nuget package bundles the following libraries and it is not necessary to get Intel Math Kernel Library.
     * libiomp5md.dll
     * mkl_core.dll
     * mkl_def.dll
@@ -40,6 +40,16 @@ You can install the following nuget packages.
   * We recommend to install latest driver suitable your graphic card and check whether availability CUDA.
 * (Optional for CUDA package) [cuDNN](https://developer.nvidia.com/rdp/cudnn-download)
 * (Optional for MKL pacakge) [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download)
+  * But apt-get support to install Intel Math Kernel Library
+````sh
+$ apt-get update
+$ apt install -y wget apt-transport-https
+$ wget https://apt.repos.intel.com/intel-gpg-keys/GPG-PUB-KEY-INTEL-SW-PRODUCTS-2019.PUB
+$ apt-key add GPG-PUB-KEY-INTEL-SW-PRODUCTS-2019.PUB
+$ sh -c 'echo deb https://apt.repos.intel.com/mkl all main > /etc/apt/sources.list.d/intel-mkl.list'
+$ apt-get update
+$ apt-get install -y intel-mkl-64bit-2019.0-045
+````
 
 ### OSX
 
@@ -47,6 +57,7 @@ You can install the following nuget packages.
   * Install from [here](https://support.apple.com/en-us/HT201341)
   * `brew cask install xquartz`
 * (Optional for MKL pacakge) [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download)
+  * Install Intel MKL 2019 Initial Release
 
 # Install
 
