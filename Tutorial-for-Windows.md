@@ -13,7 +13,6 @@
 * (Optional for using CUDA) [CUDA](https://developer.nvidia.com/cuda-downloads)
 * (Optional for using CUDA) [cuDNN](https://developer.nvidia.com/rdp/cudnn-download)
   * Install it to CUDA_HOME directory
-* (Optional for using MKL) [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download)
 
 # Preparations
 
@@ -33,7 +32,6 @@ $ pwsh Build.ps1 <Release/Debug> <cpu/cuda/mkl> <32/64> <desktop/uwp> <optional:
 ```
 
 * Install [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads) and [cuDNN](https://developer.nvidia.com/rdp/cudnn-download) if you want to use CUDA
-* Install [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download) if you want to use Intel MKL
 
 3. Binary files will be in **build_*\Release** or **build_*\Debug**
 
@@ -47,7 +45,6 @@ $ pwsh Build.ps1 <Release/Debug> <cpu/cuda/mkl> <32/64> <desktop/uwp> <optional:
 ```
 
 * Install [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads) and [cuDNN](https://developer.nvidia.com/rdp/cudnn-download) if you want to use CUDA
-* Install [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download) if you want to use Intel MKL
 
 3. Binary files will be in **build_*\Release** or **build_*\Debug**
 
