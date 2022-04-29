@@ -24,10 +24,15 @@ cd DlibDotNet
 ./Initialize.sh
 ````
 
-## RHEL/Fedora/CentOS
+## RHEL/Fedora/CentOS 7
 ```
-sudo yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
-sudo yum install libX11-devel openblas-devel
+$ sudo yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+$ sudo rpm -Uvh https://packages.microsoft.com/config/centos/7/packages-microsoft-prod.rpm
+$ sudo yum update
+$ sudo yum groupinstall 'Development tools'
+$ sudo yum install -y dotnet-sdk-2.1 openblas-devel powershell cmake3
+$ sudo ln -s /usr/bin/cmake3 /usr/bin/cmake
+$ sudo yum install https://github.com/PowerShell/PowerShell/releases/download/v7.2.2/powershell-lts-7.2.2-1.rh.x86_64.rpm
 ```
 ## Ubuntu/debian
 ```
