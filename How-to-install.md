@@ -36,6 +36,8 @@ You can install the following nuget packages.
   * Ubuntu: `sudo apt-get install libx11-6`
 * OpenBLAS
   * Ubuntu: `sudo apt-get install libopenblas-dev`
+* libgdiplus
+  * `sudo apt-get install libgdiplus`
 * (Optional for CUDA package) [CUDA](https://developer.nvidia.com/cuda-downloads)
   * We recommend to install latest driver suitable your graphic card and check whether availability CUDA.
 * (Optional for CUDA package) [cuDNN](https://developer.nvidia.com/rdp/cudnn-download)
@@ -56,6 +58,8 @@ $ apt-get install -y intel-mkl-64bit-2019.0-045
 * X11
   * Install from [here](https://support.apple.com/en-us/HT201341)
   * `brew cask install xquartz`
+* libgdiplus
+  * `brew install mono-libgdiplus`
 * (Optional for MKL pacakge) [Intel Math Kernel Library](https://software.intel.com/en-us/mkl/choose-download)
   * Install Intel MKL 2019 Initial Release
 
